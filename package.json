@@ -1,0 +1,11 @@
+{
+  "name": "lyric-motion-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion lyric motion template: timed lines, typing reveal, highlight, camera relay.",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "remotion": "^4.0.0"
+  }
+}

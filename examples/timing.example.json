@@ -1,0 +1,14 @@
+{
+  "note": "Placeholder text only. Replace with your own timed lines.",
+  "lines": [
+    {
+      "startFrame": 0,
+      "endFrame": 90,
+      "words": [
+        {"text": "sample", "startFrame": 0, "endFrame": 30},
+        {"text": "line", "startFrame": 30, "endFrame": 60},
+        {"text": "here", "startFrame": 60, "endFrame": 90}
+      ]
+    }
+  ]
+}
